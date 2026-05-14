@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Discussions
+    url: https://github.com/orgs/lanka-ai-foundation/discussions
+    about: Ask a question, share an idea, or introduce yourself. Not a bug? Start here.
+  - name: 🛡️ Report a security vulnerability
+    url: https://github.com/lanka-ai-foundation/.github/blob/main/SECURITY.md
+    about: Please do NOT open a public issue for security problems — see our policy.
